@@ -1,5 +1,47 @@
 [
   {
+    "updated_at": "2026-12-14 07:57 KST",
+    "keyword": "corporate strategy business model innovation",
+    "count": 1,
+    "papers": [
+      {
+        "paper_id": "W2422895071",
+        "original_title": "Understanding Customer Experience Throughout the Customer Journey",
+        "korean_title": "고객 여정 전반에 걸친 고객 경험의 체계적 이해와 전략적 비즈니스 모델 혁신 프레임워크",
+        "authors": [
+          "Katherine N. Lemon",
+          "Peter C. Verhoef"
+        ],
+        "venue": "Journal of Marketing",
+        "year": 2016,
+        "citation_count": 12096,
+        "doi": "10.1509/jm.15.0420",
+        "url": "https://doi.org/10.1509/jm.15.0420",
+        "pdf_url": "",
+        "total_score": 95,
+        "journal_authority": 98,
+        "methodology_rigor": 92,
+        "practical_impact": 96,
+        "evaluation_comment": "마케팅 분야 최고 권위의 탑저널인 Journal of Marketing에 게재된 기념비적 논문으로, 1만 회 이상의 인용수를 통해 검증된 학술적·실무적 파급력을 보유하고 있습니다. 옴니채널 및 디지털 전환기 속에서 고객 경험을 기업 전략과 비즈니스 모델 혁신의 중심축으로 재정의한 핵심 연구입니다.",
+        "core_hypothesis": "고객 경험(Customer Experience, CX)은 다차원적이고 동적인 구성 개념이며, 구매 전(Pre-purchase), 구매(Purchase), 구매 후(Post-purchase)로 이어지는 총체적 여정에서 브랜드 소유, 파트너 소유, 고객 소유, 소셜/외부 접점의 상호작용을 통합 관리할 때 기업의 전략적 경쟁 우위가 창출된다.",
+        "methodology": "기존 마케팅, 서비스 경영, 소비자 심리학 문헌에 대한 광범위한 체계적 문헌고찰(Systematic Literature Review) 및 개념적 프레임워크(Conceptual Framework) 도출 방법론을 적용하여 접점(Touchpoints)의 4대 유형화와 여정 단계별 프로세스를 정형화함.",
+        "key_findings": "고객 경험은 단일 트랜잭션이 아닌 여정 전반의 인지적, 정서적, 행동적, 감각적 반응의 누적 결과물이며, 기업이 통제 가능한 접점 외에도 파트너 및 소셜 미디어 등 외부 접점의 비중이 급증했습니다. 이에 따라 마케팅뿐 아니라 IT, 공급망, 인사 등 전사적 조직 기능과 외부 파트너 생태계를 유기적으로 연계하는 고객 경험 관리(CEM) 역량이 필수적입니다.",
+        "strategic_insight": "전략적 비즈니스 모델 혁신 관점에서 제품 및 서비스 자체의 차별화를 넘어, 엔드투엔드(End-to-End) 고객 여정 데이터를 통합 파이프라인으로 구축해야 합니다. 또한 조직 사일로를 해체하고 고객 접점 오케스트레이션(Touchpoint Orchestration) 역량을 강화함으로써 옴니채널 기반의 새로운 고객 가치 제안(CVP)을 설계해야 합니다.",
+        "limitations": "개념적 모델 제시 및 정성적 문헌 고찰에 집중되어 있어 특정 산업군별 정량적 실증 분석이나 계량경제학적 성과 인과관계 검증이 상대적으로 제한적입니다.",
+        "tags": [
+          "고객 경험(CX)",
+          "고객 여정(Customer Journey)",
+          "비즈니스 모델 혁신",
+          "옴니채널 전략",
+          "고객경험관리(CEM)",
+          "기업 전략"
+        ],
+        "original_abstract": "Understanding customer experience and the customer journey over time is critical for firms. Customers now interact with firms through myriad touch points in multiple channels and media, and customer experiences are more social in nature. These changes require firms to integrate multiple business functions, and even external partners, in creating and delivering positive customer experiences. In this article, the authors aim to develop a stronger understanding of customer experience and the customer journey in this era of increasingly complex customer behavior. To achieve this goal, they examine existing definitions and conceptualizations of customer experience as a construct and provide a historical perspective of the roots of customer experience within marketing. Next, they attempt to bring together what is currently known about customer experience, customer journeys, and customer experience management. Finally, they identify critical areas for future research on this important topic.",
+        "apa_citation": "Lemon, K. N., & Verhoef, P. C. (2016). Understanding Customer Experience Throughout the Customer Journey. Journal of Marketing, 80(6), 69–96. https://doi.org/10.1509/jm.15.0420"
+      }
+    ]
+  },
+  {
     "updated_at": "2026-12-02 08:35 KST",
     "keyword": "corporate strategy business model innovation",
     "count": 1,

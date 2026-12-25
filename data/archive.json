@@ -1,5 +1,150 @@
 [
   {
+    "updated_at": "2026-12-26 07:29 KST",
+    "keyword": "corporate strategy business model innovation",
+    "count": 4,
+    "papers": [
+      {
+        "paper_id": "W2089402107",
+        "original_title": "Dynamic capabilities: what are they?",
+        "korean_title": "동적 역량이란 무엇인가? 자원기반관점의 재해석과 시장 속도에 따른 전략적 루틴",
+        "authors": [
+          "Kathleen M. Eisenhardt",
+          "Jeffrey A. Martin"
+        ],
+        "venue": "Strategic Management Journal",
+        "year": 2000,
+        "citation_count": 20850,
+        "doi": "10.1002/1097-0266(200010/11)21:10/11<1105::aid-smj133>3.0.co;2-e",
+        "url": "https://doi.org/10.1002/1097-0266(200010/11)21:10/11<1105::aid-smj133>3.0.co;2-e",
+        "pdf_url": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1002/1097-0266%28200010/11%2921%3A10/11%3C1105%3A%3AAID-SMJ133%3E3.0.CO%3B2-E",
+        "total_score": 97,
+        "journal_authority": 98,
+        "methodology_rigor": 95,
+        "practical_impact": 98,
+        "evaluation_comment": "전략경영 분야의 기념비적 연구로, 추상적 개념에 머물던 동적 역량을 제품 개발, 제휴, 전략적 의사결정 등 구체적이고 관찰 가능한 조직 프로세스로 구체화하여 기업 전략 및 비즈니스 모델 혁신의 이론적 기초를 제공함.",
+        "core_hypothesis": "동적 역량은 모호하거나 동어반복적인 개념이 아니라 식별 가능한 조직적 루틴이며, 시장의 변동 속도(중간 역동성 vs 초고속 시장)에 따라 역량의 형태, 프로세스의 안정성 및 지속가능한 경쟁우위 창출 메커니즘이 근본적으로 달라진다.",
+        "methodology": "자원기반관점(RBV)에 대한 이론적 고찰과 광범위한 기존 실증 문헌들의 통합적 메타 개념화(Conceptual synthesis)를 결합하여 동적 역량의 실체와 진화적 학습 메커니즘을 도출함.",
+        "key_findings": "동적 역량은 개별 기업의 경로의존성을 띠지만 산업 전반에 걸쳐 공통성(베스트 프랙티스)을 지니며 대체 가능함. 중간 속도 시장에서는 정형화되고 분석적인 루틴으로 작동하나, 초고속 시장에서는 단순하고 직관적이며 경험에 기반한 취약한 프로세스로 기능함.",
+        "strategic_insight": "경영진은 고정된 핵심역량에 집착하기보다 시장의 변화 속도에 맞춰 비즈니스 모델 재편 역량을 유연하게 튜닝해야 함. 급변하는 환경에서는 복잡한 전략 기획 대신 단순 규칙(Simple Rules) 중심의 신속한 실험과 자원 재배치가 필수적임.",
+        "limitations": "개념적 프레임워크 제시 중심으로 단일 연구 내 정량적 실증 검증이 직접 수행되지 않았으며, 공통성과 이질성 사이의 미세한 상호작용 메커니즘에 대한 추가 실증 데이터가 요구됨.",
+        "tags": [
+          "Corporate Strategy",
+          "Dynamic Capabilities",
+          "Business Model Innovation",
+          "Resource-Based View",
+          "Strategic Routines"
+        ],
+        "original_abstract": "This paper focuses on dynamic capabilities and, more generally, the resource-based view of the firm. We argue that dynamic capabilities are a set of specific and identifiable processes such as product development, strategic decision making, and alliancing. They are neither vague nor tautological. Although dynamic capabilities are idiosyncratic in their details and path dependent in their emergence, they have significant commonalities across firms (popularly termed ‘best practice’). This suggests that they are more homogeneous, fungible, equifinal, and substitutable than is usually assumed. In moderately dynamic markets, dynamic capabilities resemble the traditional conception of routines. They are detailed, analytic, stable processes with predictable outcomes. In contrast, in high-velocity markets, they are simple, highly experiential and fragile processes with unpredictable outcomes. Finally, well-known learning mechanisms guide the evolution of dynamic capabilities. In moderately dynamic markets, the evolutionary emphasis is on variation. In high-velocity markets, it is on selection. At the level of RBV, we conclude that traditional RBV misidentifies the locus of long-term competitive advantage in dynamic markets, overemphasizes the strategic logic of leverage, and reaches a boundary condition in high-velocity markets. Copyright © 2000 John Wiley & Sons, Ltd.",
+        "apa_citation": "Eisenhardt, K. M., & Martin, J. A. (2000). Dynamic capabilities: what are they? Strategic Management Journal, 21(10‐11), 1105-1121."
+      },
+      {
+        "paper_id": "W2095561982",
+        "original_title": "Architectural Innovation: The Reconfiguration of Existing Product Technologies and the Failure of Established Firms",
+        "korean_title": "아키텍처 혁신: 기존 제품 기술의 재구성과 기존 지배기업의 실패 요인",
+        "authors": [
+          "Rebecca Marta Henderson",
+          "Kim B. Clark"
+        ],
+        "venue": "Administrative Science Quarterly",
+        "year": 1990,
+        "citation_count": 10994,
+        "doi": "10.2307/2393549",
+        "url": "https://doi.org/10.2307/2393549",
+        "pdf_url": "",
+        "total_score": 95,
+        "journal_authority": 97,
+        "methodology_rigor": 96,
+        "practical_impact": 94,
+        "evaluation_comment": "혁신을 부품과 시스템 아키텍처 관점으로 세분화하여 기존 우량 기업이 겉보기에 미미한 기술 변화에 왜 파괴되는지를 규명한 조직·전략 분야의 고전 명저로, 비즈니스 모델 및 제품 아키텍처 재편 전략에 심대한 통찰을 제공함.",
+        "core_hypothesis": "혁신은 단순한 점진적/급진적 이분법을 넘어 부품 기술과 아키텍처 기술의 축으로 구분되며, 기존 기업의 인지적 편향과 조직 루틴에 내재화된 아키텍처 지식의 파괴가 선도 기업의 몰락을 초래한다.",
+        "methodology": "반도체 포토리소그래피 정렬 장비 산업의 장기 역사적 데이터와 기업 패널 자료를 활용한 심층 정성·정량 결합 사례 분석(In-depth empirical industry case study).",
+        "key_findings": "기존 지배기업들은 개별 부품 단위의 혁신에는 우수하게 대응하지만, 부품 간 연결 방식을 재구성하는 아키텍처 혁신 앞에서는 기존 조직 구조와 정보 처리 필터로 인해 위협을 제때 인지하지 못하고 연쇄적으로 실패함.",
+        "strategic_insight": "비즈니스 모델 혁신을 추진할 때 기존 조직의 커뮤니케이션 채널과 정보 필터링 구조를 의도적으로 해체하고 재구성하지 않으면, 새로운 가치 제안과 시스템적 변화를 온전히 수용할 수 없음.",
+        "limitations": "단일 제조업 산업(반도체 노광 장비)의 하드웨어 기술 중심 연구로 진행되어 현대 디지털 플랫폼이나 순수 서비스 비즈니스 모델로의 직접적 일반화에는 맥락적 보정이 필요함.",
+        "tags": [
+          "Architectural Innovation",
+          "Corporate Strategy",
+          "Organizational Inertia",
+          "Technological Change",
+          "Business Transformation"
+        ],
+        "original_abstract": "This paper demonstrates that the traditional categorization of innovation as either incremental or radical is incomplete and potentially misleading and does not account for the sometimes disastrous effects on industry incumbents of seemingly minor improvements in technological products. We examine such innovations more closely and, distinguishing between the components of a product and the ways they are integrated into the system that is the product \"architecture,\" define them as innovations that change the architecture of a product without changing its components. We show that architectural innovations destroy the usefulness of the architectural knowledge of established firms, and that since architectural knowledge tends to become embedded in the structure and information-processing procedures of established organizations, this destruction is difficult for firms to recognize and hard to correct. Architectural innovation therefore presents established organizations with subtle challenges that may have significant competitive implications. We illustrate the concept's explanatory force through an empirical study of the semiconductor photolithographic alignment equipment industry, which has experienced a number of architectural innovations.",
+        "apa_citation": "Henderson, R. M., & Clark, K. B. (1990). Architectural innovation: The reconfiguration of existing product technologies and the failure of established firms. Administrative Science Quarterly, 35(1), 9-30."
+      },
+      {
+        "paper_id": "W2756283300",
+        "original_title": "Conceptualizing the circular economy: An analysis of 114 definitions",
+        "korean_title": "순환 경제의 개념화: 114개 정의에 대한 체계적 분석 및 비즈니스 모델 적용 시사점",
+        "authors": [
+          "Julian Kirchherr",
+          "Denise Reike",
+          "Marko P. Hekkert"
+        ],
+        "venue": "Resources, Conservation and Recycling",
+        "year": 2017,
+        "citation_count": 14958,
+        "doi": "10.1016/j.resconrec.2017.09.005",
+        "url": "https://doi.org/10.1016/j.resconrec.2017.09.005",
+        "pdf_url": "https://www.sciencedirect.com/science/article/pii/S0921344917302835/pdf",
+        "total_score": 92,
+        "journal_authority": 91,
+        "methodology_rigor": 94,
+        "practical_impact": 92,
+        "evaluation_comment": "순환 경제(CE)에 대한 학계와 산업계의 무분별한 용어 혼용을 114개 정의의 17개 차원 코딩을 통해 집대성한 핵심 기준 논문으로, ESG 기반 비즈니스 모델 혁신의 개념적 정합성을 확보하는 데 필수적임.",
+        "core_hypothesis": "순환 경제 개념에 대한 다양한 이해관계자들의 정의는 통일성이 결여되어 있으며, 특히 비즈니스 모델과 체계적 전환(Systemic shift)의 연계 부족이 순환 경제의 실질적 구현을 저해하고 있다.",
+        "methodology": "체계적 문헌 분석(Systematic Literature Review) 및 114개 개념 정의에 대한 다차원 질적 콘텐츠 코딩(17개 코딩 차원 적용).",
+        "key_findings": "순환 경제는 대부분 단순 '3R(Reduce, Reuse, Recycle)'로 환원되어 인식되고 있으며, 시스템적 전환이나 사회적 형평성 차원의 고려가 미흡함. 특히 새로운 지속가능 비즈니스 모델 구축이나 소비자 역할이 촉진자(Enabler)로서 강조되지 못하고 있음을 규명함.",
+        "strategic_insight": "기업은 단순 폐기물 재활용 차원의 접근을 벗어나, 제품 수명 연장, 서비스화(Servitization, PaaS), 역물류 구조를 통합한 전사적 순환 비즈니스 모델 혁신(Circular Business Model Innovation)을 설계해야 함.",
+        "limitations": "개념 정의 텍스트 분석에 국한되어 있어, 실제 각 기업 현장에서 순환 비즈니스 모델이 경제적 이익과 환경적 성과를 동시에 달성하는 정량적 성과 메커니즘 분석은 포함하지 않음.",
+        "tags": [
+          "Circular Economy",
+          "Sustainable Business Models",
+          "Business Model Innovation",
+          "Systemic Transition",
+          "Content Analysis"
+        ],
+        "original_abstract": "The circular economy concept has gained momentum both among scholars and practitioners. However, critics claim that it means many different things to different people. This paper provides further evidence for these critics. The aim of this paper is to create transparency regarding the current understandings of the circular economy concept. For this purpose, we have gathered 114 circular economy definitions which were coded on 17 dimensions. Our findings indicate that the circular economy is most frequently depicted as a combination of reduce, reuse and recycle activities, whereas it is oftentimes not highlighted that CE necessitates a systemic shift. We further find that the definitions show few explicit linkages of the circular economy concept to sustainable development. The main aim of the circular economy is considered to be economic prosperity, followed by environmental quality; its impact on social equity and future generations is barely mentioned. Furthermore, neither business models nor consumers are frequently outlined as enablers of the circular economy. We critically discuss the various circular economy conceptualizations throughout this paper. Overall, we hope to contribute via this study towards the coherence of the circular economy concept; we presume that significantly varying circular economy definitions may eventually result in the collapse of the concept.",
+        "apa_citation": "Kirchherr, J., Reike, D., & Hekkert, M. P. (2017). Conceptualizing the circular economy: An analysis of 114 definitions. Resources, Conservation and Recycling, 127, 221-232."
+      },
+      {
+        "paper_id": "W3126081245",
+        "original_title": "Measuring Economic Policy Uncertainty",
+        "korean_title": "경제 정책 불확실성 측정 지수(EPU)의 구축과 기업 투자 및 거시경제 영향 분석",
+        "authors": [
+          "Scott Baker",
+          "Nicholas Bloom",
+          "Steven J. Davis"
+        ],
+        "venue": "The Quarterly Journal of Economics",
+        "year": 2016,
+        "citation_count": 14821,
+        "doi": "10.1093/qje/qjw024",
+        "url": "https://doi.org/10.1093/qje/qjw024",
+        "pdf_url": "",
+        "total_score": 90,
+        "journal_authority": 99,
+        "methodology_rigor": 96,
+        "practical_impact": 82,
+        "evaluation_comment": "경제 정책 불확실성(EPU)이라는 핵심 거시 변수를 신문 텍스트 마이닝을 통해 정량 지수화한 세계 최고 수준의 계량경제학 논문으로, 기업의 대규모 전략적 투자 및 신사업 전환 시점 결정에 필수적인 외부 환경 분석 지표를 제공함.",
+        "core_hypothesis": "경제 정책에 대한 정책 불확실성은 기업의 실물 투자 지연, 고용 감소 및 주가 변동성 확대를 초래하며, 이는 미시적 기업 행태 및 거시 경제 전체의 경기 침체로 직접 전이된다.",
+        "methodology": "대규모 신문 기사 텍스트 마이닝 알고리즘 및 12,000건 기사의 수작업 교차 검증, 기업 미시 패널 회귀분석, 12개 주요국 패널 벡터자기회귀(PVAR) 모형을 결합한 복합 계량 분석.",
+        "key_findings": "EPU 지수는 주요 정치·경제적 이벤트 시기마다 급등하며, 정책 민감 산업(방산, 헬스케어, 금융, 인프라) 기업의 투자 위축과 주가 변동성 심화를 정량적으로 입증함. 거시적으로도 총생산과 고용 감소를 유발함.",
+        "strategic_insight": "전략 기획 담당자는 비즈니스 모델 전환 및 대규모 설비/R&D 투자를 집행할 때 EPU 지수를 전략적 리얼 옵션(Real Options) 실행의 트리거 지표로 활용하여 다운사이드 리스크를 통제해야 함.",
+        "limitations": "주로 거시경제적 투자 위축 메커니즘에 초점을 맞추어, 불확실성 환경을 역이용하여 파괴적 비즈니스 모델 혁신을 가속화하는 기회주의적 전략 메커니즘 규명에는 한계가 있음.",
+        "tags": [
+          "Economic Policy Uncertainty",
+          "Corporate Strategy",
+          "Investment Decision",
+          "Macro Environment",
+          "Real Options"
+        ],
+        "original_abstract": "We develop a new index of economic policy uncertainty (EPU) based on newspaper coverage frequency. Several types of evidence—including human readings of 12,000 newspaper articles—indicate that our index proxies for movements in policy-related economic uncertainty. Our U.S. index spikes near tight presidential elections, Gulf Wars I and II, the 9/11 attacks, the failure of Lehman Brothers, the 2011 debt ceiling dispute, and other major battles over fiscal policy. Using firm-level data, we find that policy uncertainty is associated with greater stock price volatility and reduced investment and employment in policy-sensitive sectors like defense, health care, finance, and infrastructure construction. At the macro level, innovations in policy uncertainty foreshadow declines in investment, output, and employment in the United States and, in a panel vector autoregressive setting, for 12 major economies. Extending our U.S. index back to 1900, EPU rose dramatically in the 1930s (from late 1931) and has drifted upward since the 1960s.",
+        "apa_citation": "Baker, S. R., Bloom, N., & Davis, S. J. (2016). Measuring economic policy uncertainty. The Quarterly Journal of Economics, 131(4), 1593-1636."
+      }
+    ]
+  },
+  {
     "updated_at": "2026-12-14 07:57 KST",
     "keyword": "corporate strategy business model innovation",
     "count": 1,

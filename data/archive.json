@@ -1,5 +1,47 @@
 [
   {
+    "updated_at": "2027-01-01 11:24 KST",
+    "keyword": "corporate strategy business model innovation",
+    "count": 1,
+    "papers": [
+      {
+        "paper_id": "W2098419406",
+        "original_title": "The use of partial least squares path modeling in international marketing",
+        "korean_title": "국제 마케팅 및 전략 연구에서의 부분최소제곱(PLS) 경로 모델링 활용 현황과 평가 가이드라인",
+        "authors": [
+          "Jörg Henseler",
+          "Christian Marc Ringle",
+          "Rudolf R. Sinkovics"
+        ],
+        "venue": "Advances in international marketing",
+        "year": 2009,
+        "citation_count": 14655,
+        "doi": "10.1108/s1474-7979(2009)0000020014",
+        "url": "https://doi.org/10.1108/s1474-7979(2009)0000020014",
+        "pdf_url": "",
+        "total_score": 86,
+        "journal_authority": 80,
+        "methodology_rigor": 95,
+        "practical_impact": 83,
+        "evaluation_comment": "비록 도메인은 국제 마케팅에 초점을 맞추고 있으나 14,000회 이상의 기념비적 인용수를 기록하며 전략 및 비즈니스 모델 실증 연구에서 PLS-SEM의 표준 평가 프레임워크를 정립한 필독 방법론 논문임.",
+        "core_hypothesis": "국제 마케팅 및 경영학 실증 연구에서 PLS 경로 모델링의 적용 타당성과 분석 신뢰도를 높이기 위해서는 체계적인 모델 평가 기준과 보고 지침이 확립되어야 한다.",
+        "methodology": "주요 학술 데이터베이스를 통해 엄선된 30편 이상의 더블 블라인드 동료심사 논문을 전수 조사하여 PLS 경로 모델링의 사용 동기, 복합 분석 기법 결합 양상, 측정 및 구조 모델 평가 절차를 메타 수준에서 분석함.",
+        "key_findings": "PLS는 표본 크기 제약, 데이터 비정규성, 형성적 측정 모델 적용 상황에서 선호되었으나 모델 평가 보고의 엄밀성이 일관되지 못했음을 확인하고, 측정 모델(신뢰도/타당도)과 구조 모델(설명력/예측력)을 평가하는 2단계 표준 지침을 제안함.",
+        "strategic_insight": "비즈니스 모델 혁신과 기업 전략 연구는 다차원의 형성적 개념과 복잡한 인과 경로를 자주 다루므로, 본 논문의 가이드라인을 준수함으로써 전략적 가설 검증과 데이터 기반 비즈니스 분석의 학술적·실무적 신뢰성을 크게 제고할 수 있음.",
+        "limitations": "초기 국제 마케팅 분야의 한정된 표본(30여 편)을 대상으로 하여 최근 전략 경영 분야 전반의 복잡한 최신 방법론적 이슈(CB-SEM과의 비교 우위 및 모형 적합도 검정 발전)를 모두 포괄하지는 못함.",
+        "tags": [
+          "PLS-SEM",
+          "경영학연구방법론",
+          "비즈니스모델실증분석",
+          "구조방정식",
+          "전략경영분석"
+        ],
+        "original_abstract": "In order to determine the status quo of PLS path modeling in international marketing research, we conducted an exhaustive literature review. An evaluation of double-blind reviewed journals through important academic publishing databases (e.g., ABI/Inform, Elsevier ScienceDirect, Emerald Insight, Google Scholar, PsycINFO, Swetswise) revealed that more than 30 academic articles in the domain of international marketing (in a broad sense) used PLS path modeling as means of statistical analysis. We assessed what the main motivation for the use of PLS was in respect of each article. Moreover, we checked for applications of PLS in combination with one or more additional methods, and whether the main reason for conducting any additional method(s) was mentioned.",
+        "apa_citation": "Henseler, J., Ringle, C. M., & Sinkovics, R. R. (2009). The use of partial least squares path modeling in international marketing. Advances in International Marketing, 20, 277-319. https://doi.org/10.1108/s1474-7979(2009)0000020014"
+      }
+    ]
+  },
+  {
     "updated_at": "2026-12-31 11:07 KST",
     "keyword": "corporate strategy business model innovation",
     "count": 4,
